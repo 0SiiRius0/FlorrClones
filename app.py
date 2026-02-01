@@ -76,6 +76,6 @@ with right_col:
 # Current site iframe
 st.header("🖥️ Current Site")
 if st.session_state.current_site:
-    st.components.v1.iframe(st.session_state.current_site, height=600)
+    st.components.v1.iframe(st.session_state.current_site, height=400)
 else:
     st.info("Open a site from the list on the right to display it here.")
