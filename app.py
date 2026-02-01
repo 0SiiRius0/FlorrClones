@@ -18,7 +18,7 @@ sites = load_sites(SITES_FILE)
 
 # --- Pinned site (cannot be unpinned by users) ---
 PINNED_URL = st.secrets.get("PINNED_URL", "https://florr.io")
-PINNED_NAME = st.secrets.get("PINNED_NAME", "Florr (Original)")
+PINNED_NAME = st.secrets.get("PINNED_NAME", "Florr (Original) (Unfortunately Currently Non-Functional)")
 
 # --- Session state for current displayed site ---
 if "current_site" not in st.session_state:
